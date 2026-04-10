@@ -1,0 +1,22 @@
+@import 'tailwindcss';
+@import 'uniwind';
+
+@theme {
+  --color-love-bg: #FFFFFF;
+  --color-love-primary: #FF4D82;
+  --color-love-secondary: #FF8FAB;
+  --color-love-accent: #FFD6E0;
+  --color-love-dark: #8B1A4A;
+  --color-love-gold: #E94A7C;
+  --color-love-white: #FFFFFF;
+  --color-love-muted: #F8E8EE;
+  --color-love-field: #F5F0F3;
+  --color-love-surface: #FFFBFC;
+  --color-love-text: #4A2030;
+  --color-love-border: #EDE5E9;
+  --color-love-ink: #6B4554;
+  --color-love-success: #E8F5E9;
+  --color-love-danger: #FFEBEE;
+  --color-love-warn: #FCE8F0;
+  --font-nunito: 'Nunito_700Bold';
+}
